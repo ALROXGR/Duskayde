@@ -10,3 +10,4 @@
   6. Fix what the review finds, and have the fixes reviewed too.
   7. When the review finds nothing left to fix, merge the pull request.
 - By default I don't review, approve or merge by hand, so don't wait for me unless I say so.
+- Exception: `full` (the full edition) and `gh-pages` (the website) are updated directly, without a pull request.
